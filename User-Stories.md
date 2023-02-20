@@ -33,7 +33,7 @@
     * I can click "Delete" to permanently delete a card I have created.
       * So that I can easily delete expired cards.
 
-## Transcations
+## Transactions
 
 ### Create Transaction
 
