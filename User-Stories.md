@@ -101,7 +101,7 @@
 
 ### Deleting Transactions
 
-* As a logged in user, I want to be able to delete my transactions by clicking a Delete button associated with the transaction anywhere that the transaction appears.
+* As a logged in user, I want to be able to delete my transactions by clicking a Delete button associated with the transaction anywhere that the transaction appears, a user should only be able to delete a transaction if it has not been completed already by the other party.
   * When I'm on the `/dashboard/transactions` page:
     * I can click "Delete" to permanently delete a transaction I have created.
       * So that I can easily delete a pending transaction made by mistake.
