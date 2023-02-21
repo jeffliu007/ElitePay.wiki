@@ -27,3 +27,10 @@ ElitePay, a payment app, is a website for users to create a debit card and parta
 ## 5. Followers Future Feature
 - Users can follow or be followed by other Users
 - Users can unfollow Users they are currently following
+
+## Bonus Feature 1 
+- Implementing different themes with a toggle
+
+## Bonus Feature 2
+- Websockets with the chatroom
+
