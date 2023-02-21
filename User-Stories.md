@@ -94,7 +94,7 @@
 
 ### Updating Transactions
 
-* As a logged in user, I want to be able to edit my transactions by clicking an Edit button associated with the transaction anywhere that the transaction appears.
+* As a logged in user, I want to be able to edit my transactions by clicking an Edit button associated with the transaction anywhere that the transaction appears. A user will be allowed to update a transaction as long as it has not been completed by the other party and all data will be able to be updated.
   * When I'm on the `/dashboard/transactions/:transactionId` page:
     * I can click "Edit" to make permanent changes to the transaction I have created.
       * So that I can fix any errors I make before a user sees it.
