@@ -78,7 +78,7 @@
 * As a logged in user, I want to be able to create a new transaction.
   * When I'm on the `/dashboard/transactions page:
     * I can create and submit a new transaction.
-      * So that I can send or receive money.
+      * So that I can send money to another user.
 
 ### Viewing Transactions
 
@@ -89,19 +89,19 @@
 
 * As a logged in user, I want to be able to view a specific transaction and its associated information.
   * When I'm on the `/dashboard/transactions/:transactionId` page:
-    * I can view the content of the transaction like the user's message or the amount.
+    * I can view the content of the transaction including the user's message or the amount.
       * So that I can view and choose the specific transaction I want to view.
 
 ### Updating Transactions
 
-* As a logged in user, I want to be able to edit my transactions by clicking an Edit button associated with the transaction anywhere that the transaction appears. A user will be allowed to update a transaction as long as it has not been completed by the other party and all data will be able to be updated.
+* As a logged in user, I want to be able to edit my transactions by clicking an Edit button associated with the transaction anywhere that the transaction appears. A user will be allowed to update a transaction as long as it has not been processed.
   * When I'm on the `/dashboard/transactions/:transactionId` page:
     * I can click "Edit" to make permanent changes to the transaction I have created.
       * So that I can fix any errors I make before a user sees it.
 
 ### Deleting Transactions
 
-* As a logged in user, I want to be able to delete my transactions by clicking a Delete button associated with the transaction anywhere that the transaction appears, a user should only be able to delete a transaction if it has not been completed already by the other party.
+* As a logged in user, I want to be able to delete my transactions by clicking a Delete button associated with the transaction anywhere that the transaction appears, a user should only be able to delete a transaction if it has not been processed.
   * When I'm on the `/dashboard/transactions` page:
     * I can click "Delete" to permanently delete a transaction I have created.
       * So that I can easily delete a pending transaction made by mistake.
